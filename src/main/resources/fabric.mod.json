@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "droppersswap",
+  "version": "${version}",
+  "name": "DropperSwap",
+  "description": "Instantly batch collect selected dropper slots into the main inventory, then press R to return them to their original slots.",
+  "authors": [
+    "DropperSwap contributors"
+  ],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.droppersswap.DropperSwapClient"
+    ]
+  },
+  "mixins": [
+    "droppersswap.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
